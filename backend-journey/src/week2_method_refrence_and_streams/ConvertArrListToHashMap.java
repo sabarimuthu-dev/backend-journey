@@ -16,7 +16,14 @@ public class ConvertArrListToHashMap {
 
         System.out.println(anime);
 
-       HashMap<String,Integer> wordCountMap =  anime.stream().collect(Collectors.toMap(Function.identity(),String::length,(e1,e2)-> e1, HashMap::new));
+        HashMap<String, Integer> wordCountMap =
+                anime.stream()
+                        .collect(
+                                Collectors.toMap(
+                                        Function.identity(),
+                                        String::length,
+                                        (e1, e2) -> e1,
+                                        HashMap::new));
         System.out.println(wordCountMap);
     }
 }

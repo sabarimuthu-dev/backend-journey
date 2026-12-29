@@ -48,9 +48,13 @@ public class MainApp {
                     Long idNum = scanner.nextLong();
                     try {
                         User userInfo = service.getUserById(idNum);
-                        System.out.println("Id : " + userInfo.getId() +
-                                " Name: " + userInfo.getDisplayName() +
-                                " Email: " + userInfo.getEmail());
+                        System.out.println(
+                                "Id : "
+                                        + userInfo.getId()
+                                        + " Name: "
+                                        + userInfo.getDisplayName()
+                                        + " Email: "
+                                        + userInfo.getEmail());
                     } catch (UserNotFoundException e) {
                         System.out.println(e.getMessage());
                     }
@@ -58,13 +62,16 @@ public class MainApp {
 
                 case 3:
                     Map<Long, User> users = service.findAllUsers();
-                    users.forEach((idNumber, user) -> {
-                        System.out.println(
-                                "ID: " + user.getId() +
-                                        ", Name: " + user.getDisplayName() +
-                                        ", Email: " + user.getEmail()
-                        );
-                    });
+                    users.forEach(
+                            (idNumber, user) -> {
+                                System.out.println(
+                                        "ID: "
+                                                + user.getId()
+                                                + ", Name: "
+                                                + user.getDisplayName()
+                                                + ", Email: "
+                                                + user.getEmail());
+                            });
                     break;
 
                 case 4:

@@ -4,20 +4,20 @@ public class Student {
     private int age;
     private String name;
 
-    Student(int age, String name){
+    Student(int age, String name) {
         this.age = age;
-        this.name  =name;
+        this.name = name;
     }
 
-    public int getAge(){
+    public int getAge() {
         return age;
     }
 
-    public String getName(){
+    public String getName() {
         return name;
     }
 
-    public String toString(){
-        return "Student name "+this.getName()+" Student Age "+this.age;
+    public String toString() {
+        return "Student name " + this.getName() + " Student Age " + this.age;
     }
 }

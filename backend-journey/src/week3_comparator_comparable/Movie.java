@@ -1,11 +1,11 @@
 package week3_comparator_comparable;
 
-public class Movie implements Comparable<Movie>{
+public class Movie implements Comparable<Movie> {
     private String name;
     private double rating;
     private int year;
 
-    public Movie(String name, double rating, int year){
+    public Movie(String name, double rating, int year) {
         this.name = name;
         this.rating = rating;
         this.year = year;
@@ -13,18 +13,18 @@ public class Movie implements Comparable<Movie>{
 
     @Override
     public int compareTo(Movie o) {
-        return Integer.compare(this.year , o.year);
+        return Integer.compare(this.year, o.year);
     }
 
-    public String getName(){
+    public String getName() {
         return this.name;
     }
 
-    public  double getRating(){
+    public double getRating() {
         return this.rating;
     }
 
-    public int getYear(){
+    public int getYear() {
         return this.year;
     }
 }

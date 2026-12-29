@@ -14,32 +14,29 @@ public class OptionalLearn {
         Optional<Integer> option3 = Optional.of(435);
         Optional<Integer> option4 = Optional.empty();
         option3.ifPresentOrElse(
-                (value)
-                        -> {System.out.println(""+value);},
-                ()
-                -> {
+                (value) -> {
+                    System.out.println("" + value);
+                },
+                () -> {
                     System.out.println("The given value is empty");
-                }
-        );
+                });
 
         option4.ifPresentOrElse(
-                (value)
-                ->{
+                (value) -> {
                     System.out.println(value);
                 },
-                ()
-                -> {
+                () -> {
                     System.out.println(option4);
-                }
-        );
+                });
 
-        System.out.println("Value: "+option4.orElseGet(
-                ()-> (int)(Math.random()*10)
-        ));
+        System.out.println("Value: " + option4.orElseGet(() -> (int) (Math.random() * 10)));
 
-        System.out.println("Filtered value"+ option3.filter(
-                (num)-> {return num%2 ==0;}
-        ));
+        System.out.println(
+                "Filtered value"
+                        + option3.filter(
+                                (num) -> {
+                                    return num % 2 == 0;
+                                }));
 
         System.out.println(option3.hashCode());
         System.out.println(option4.hashCode());

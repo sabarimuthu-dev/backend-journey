@@ -17,7 +17,8 @@ public class UserService {
     }
 
     public User getUserById(Long id) {
-        return repository.findById(id)
+        return repository
+                .findById(id)
                 .orElseThrow(() -> new UserNotFoundException("User not found"));
     }
 
